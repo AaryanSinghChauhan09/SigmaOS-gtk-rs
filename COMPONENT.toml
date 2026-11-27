@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-gtk-rs"
+version = "0.1.0"
+category = "platform"
+description = "Rust GTK4 bindings and widget integration for SigmaOS"
