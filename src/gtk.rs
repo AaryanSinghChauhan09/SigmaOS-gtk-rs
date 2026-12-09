@@ -273,7 +273,7 @@ pub fn parse(xml: &str) -> Result<UiFile, String> {
     let mut pending_packing: Option<Vec<(String, String)>> = None;
 
     fn attach_object(
-        stack: &mut Vec<Frame>,
+        stack: &mut [Frame],
         file: &mut UiFile,
         mut obj: UiObject,
         child_type: Option<String>,
@@ -479,14 +479,14 @@ pub fn parse(xml: &str) -> Result<UiFile, String> {
                 _ => {
                     // pop until matching open or Root
                     while let Some(f) = stack.last() {
-                        let matches = match (f, name.as_str()) {
+                        let matches = matches!(
+                            (f, name.as_str()),
                             (Frame::Object(_), "object")
-                            | (Frame::Template { .. }, "template")
-                            | (Frame::Child { .. }, "child")
-                            | (Frame::Packing(_), "packing")
-                            | (Frame::Property { .. }, "property") => true,
-                            _ => false,
-                        };
+                                | (Frame::Template { .. }, "template")
+                                | (Frame::Child, "child")
+                                | (Frame::Packing(_), "packing")
+                                | (Frame::Property { .. }, "property")
+                        );
                         if matches {
                             stack.pop();
                             break;
@@ -516,7 +516,7 @@ fn attach_signal(stack: &mut [Frame], sig: Signal) {
             }
             Frame::Property { .. }
             | Frame::Packing(_)
-            | Frame::Child { .. }
+            | Frame::Child
             | Frame::Attribute { .. }
             | Frame::Root => continue,
         }
@@ -542,10 +542,9 @@ fn attach_property(stack: &mut [Frame], name: String, value: PropValue) {
                 obj.properties.insert(name, value);
                 return;
             }
-            Frame::Property { .. }
-            | Frame::Child { .. }
-            | Frame::Attribute { .. }
-            | Frame::Root => continue,
+            Frame::Property { .. } | Frame::Child | Frame::Attribute { .. } | Frame::Root => {
+                continue
+            }
         }
     }
 }
