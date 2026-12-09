@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-gtk-rs
 - **Description:** Rust GTK4 bindings and widget integration for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~437 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~1059 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** clippy: slice args, unit-variant patterns, matches! (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
