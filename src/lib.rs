@@ -1,5 +1,9 @@
 #![forbid(unsafe_code)]
 //! Rust GTK4 bindings and widget integration for SigmaOS
+
+/// GtkBuilder `.ui` XML widget-tree parser.
+pub mod gtk;
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
