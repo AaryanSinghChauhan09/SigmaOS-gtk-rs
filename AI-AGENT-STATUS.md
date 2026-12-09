@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~437 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** Add gtk-rs integration probe (binary/pkg-config/desktop detection) (53 minutes ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (3 hours ago)
+- **Working tree:** clean
 
 ## Connection status
 
