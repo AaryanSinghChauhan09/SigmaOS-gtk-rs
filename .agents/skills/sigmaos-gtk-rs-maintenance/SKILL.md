@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gtk-rs-maintenance
-description: Maintain SigmaOS-gtk-rs (system): Rust GTK4 bindings and widget integration for SigmaOS
+description: "Maintain SigmaOS-gtk-rs (system): Rust GTK4 bindings and widget integration for SigmaOS"
 ---
 
 # SigmaOS-gtk-rs Maintenance & Parity Skill
