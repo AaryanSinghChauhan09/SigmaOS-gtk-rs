@@ -4,7 +4,7 @@ Rust GTK4 bindings and widget integration for SigmaOS
 
 ## Overview
 
-`SigmaOS-gtk-rs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-gtk-rs` — Rust GTK4 bindings and widget integration for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
