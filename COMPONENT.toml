@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-gtk-rs"
 version = "0.1.0"
-category = "platform"
+category = "GUI Frameworks"
 description = "Rust GTK4 bindings and widget integration for SigmaOS"
 language = "rust"
 license = "GPL-3.0-or-later"
